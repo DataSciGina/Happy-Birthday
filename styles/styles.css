@@ -1,0 +1,108 @@
+body {
+    font-family: "Press Start 2P", monospace;
+    height: 100vh;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+
+    /* Fondo estilo galaxia */
+    background: radial-gradient(circle at 20% 30%, #3a0ca3, transparent 40%),
+                radial-gradient(circle at 80% 70%, #f72585, transparent 40%),
+                radial-gradient(circle at 50% 50%, #4361ee, transparent 50%),
+                linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+* {
+    font-family: "Press Start 2P", monospace;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #fff;
+    text-shadow: 0 0 10px rgba(255,255,255,0.7);
+}
+
+.buttons {
+    display: flex;
+    gap: 30px;
+    position: relative;
+}
+
+.container {
+    width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-bottom: 500px;
+}
+
+button {
+    padding: 18px 36px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s, background 0.3s;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.screen {
+  display: none;             /* todas ocultas por defecto */
+  position: absolute;        /* ocupan toda la ventana pero sin molestar */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.screen.active {
+  display: flex;             /* solo la activa se muestra */
+}
+
+.open-btn {
+    background: linear-gradient(135deg, #4CAF50, #2e7d32);
+    color: white;
+}
+
+.open-btn:hover {
+    background: linear-gradient(135deg, #66bb6a, #388e3c);
+    transform: scale(1.15);
+}
+
+.no-btn {
+    background: linear-gradient(135deg, #f44336, #b71c1c);
+    color: white;
+    position: relative;
+}
+
+.no-btn:hover {
+    background: linear-gradient(135deg, #e57373, #c62828);
+}
+
+/* Mensaje final */
+.message {
+    margin-top: 40px;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #fff;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    text-shadow: 0 0 8px rgba(255,255,255,0.7);
+}
+
+.message.show {
+    opacity: 1;
+}
