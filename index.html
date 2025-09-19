@@ -1,34 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Birthday Gift</title>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Gift</title>
 
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="styles/styles.css">
-  <link rel="stylesheet" href="styles/cake.css">
-</head>
-<body>
-    <div id="screen-buttons" class="screen active container">
-        <h1>You have received a gift! 🎁<br>Do you want to open it?</h1>
-  
-        <div class="buttons">
-            <button class="open-btn">Open</button>
-            <button class="no-btn">No, thanks</button>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/cake.css">
+  </head>
+  <body>
+    <!-- Gift Modal -->
+    <div id="gift-modal" class="modal active" role="dialog" aria-modal="true">
+      <div class="modal-backdrop"></div>
+      <div class="modal-card" id="modal-card">
+        <h1 id="modal-title">Ryan Adams,</h1>
+        <p id="modal-sub">You have received a gift! 🎁 Do you want to open it?</p>
+        <div class="buttons" id="modal-actions">
+          <button class="open-btn">Open</button>
+          <button class="no-btn">No, thanks</button>
         </div>
+      </div>
     </div>
-  
-  <div id="screen-message" class="screen container">
-    <div id="message-box" class="message-box">
-      <h2 id="message-title"></h2>
-      <p id="message-text"></p>
-      <button id="see-gift-btn">See gift 🎂</button>
-    </div>
-  </div>
 
-    <div id="screen-cake" class="screen container">
+    <div id="screen-cake" class="screen">
         <div class="container">
             <div id="birthdayText"></div>
             <div class="cake-container">
@@ -44,6 +40,7 @@
 
   <script src="scripts/btns.js"></script>
   <script src="scripts/cake.js"></script>
+  <script src="scripts/modal.js"></script>
   <script src="scripts/navigation.js"></script>
 </body>
 </html>

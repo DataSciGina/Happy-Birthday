@@ -1,41 +1,16 @@
+// Simple screen switcher
 function showScreen(screenId) {
-  // Ocultar todas
+  // Ocultar todas las pantallas
   document.querySelectorAll(".screen").forEach(s => {
     s.classList.remove("active");
   });
 
-  // Mostrar la pedida
+  // Mostrar la pantalla deseada
   const target = document.getElementById(screenId);
   if (target) {
     target.classList.add("active");
   }
 }
 
-
-// Ejemplo de flujo:
-document.addEventListener("DOMContentLoaded", () => {
-  const openBtn = document.querySelector(".open-btn");
-  const noBtn = document.querySelector(".no-btn");
-  const messageTitle = document.getElementById("message-title");
-  const messageText = document.getElementById("message-text");
-  const seeGiftBtn = document.getElementById("see-gift-btn");
-
-  // Click en "Open"
-  openBtn.addEventListener("click", () => {
-    messageTitle.textContent = "Thanks for accepting!";
-    messageText.textContent = "Here’s your gift 🎉";
-    showScreen("screen-message");
-  });
-
-  // Click en "No, thanks"
-  noBtn.addEventListener("click", () => {
-    messageTitle.textContent = "Well, too bad 😏";
-    messageText.textContent = "Here’s your gift anyway!";
-    showScreen("screen-message");
-  });
-
-  // Click en "See gift"
-  seeGiftBtn.addEventListener("click", () => {
-    showScreen("screen-cake");
-  });
-});
+// Exportar a window para que btns.js lo use
+window.showScreen = showScreen;
